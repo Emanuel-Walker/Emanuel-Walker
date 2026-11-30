@@ -1,5 +1,7 @@
 # Emanuel "Manny" Walker
 
+[![Built by @learnfrommanny](https://img.shields.io/badge/Built%20by-%40learnfrommanny-111111)](https://github.com/Emanuel-Walker)
+
 👋 Hi, I'm **Emanuel Walker**.
 
 I'm a cybersecurity professional, author, and builder working at the intersection of:
