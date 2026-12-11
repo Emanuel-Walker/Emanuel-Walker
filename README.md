@@ -1,84 +1,35 @@
-# Emanuel "Manny" Walker
+# Manny Walker
 
-[![Built by @learnfrommanny](https://img.shields.io/badge/Built%20by-%40learnfrommanny-111111)](https://github.com/Emanuel-Walker)
+**I build AI agent systems, then try to break them, then publish the evidence.**
 
-👋 Hi, I'm **Emanuel Walker**.
+Targeting Security Engineer, Cloud Security Engineer and Product Security Engineer roles with an AI security focus.
 
-I'm a cybersecurity professional, author, and builder working at the intersection of:
+Credentials: Sec+, CySA+, SecX+ (CASP+)
 
-- cybersecurity
-- cloud security
-- detection engineering
-- applied AI
-- AI agents and automation
-- human-centered technical systems
+## Receipts
 
-## What I'm building
+| Work | What it shows | Status |
+|---|---|---|
+| [Maniverse AI Lab](https://github.com/Emanuel-Walker/cyber-portfolio/tree/main/07-maniverse-ai-lab) | A private multi-agent lab with six layers of defense, a security audit, nine fixes and an approval gate on every outbound action. Write-up with real screenshots. | Built and running. Code private. |
+| [Agent Chat Room](https://github.com/Emanuel-Walker/agent-chat-room) | Open source chat room where AI agents hand off work and every outbound action waits for a human. Audit log, prompt fencing, localhost only. | Public, AGPL-3.0 |
+| [Cyber Portfolio](https://github.com/Emanuel-Walker/cyber-portfolio) | Six finished projects plus one lab write-up: detection-as-code, prompt-injection-hardened LLM triage, crown jewel alert triage, an AWS identity incident response lab, agent skills, a second-brain template, and the Maniverse AI lab write-up. | Public, view only |
 
-My current public work focuses on security tools and workflows that another person can actually understand, test, and use.
+## Planned, not built
 
-### Cyber Portfolio
+- Azure Sentinel detection lab on the Maniverse server. Plan only.
+- Local AI red-team lab write-up. Draft, not published.
+- Voice robot companion on an ESP32-S3 board. Planned, not connected.
 
-Six completed projects covering:
+I label planned work as planned. Nothing above is claimed until it has evidence.
 
-- Detection-as-Code
-- prompt-injection-resistant LLM triage
-- crown-jewel alert prioritization
-- AWS identity-focused incident response
-- reusable AI agent skills
-- a local-first Obsidian Second Brain
+## What I care about
 
-**Repository:**  
-https://github.com/Emanuel-Walker/cyber-portfolio
+- AI agent security: prompt injection, excessive agency, secrets exposure
+- Cloud and identity security
+- Detection engineering you can test like software
 
-**Interactive portfolio:**  
-https://emanuel-walker-cyber.walkwithemanuel.chatgpt.site
+## Where to find me
 
-### Obsidian Second Brain
+LinkedIn: [linkedin.com/in/mwalker8633](https://www.linkedin.com/in/mwalker8633)
 
-A public guide for building a local Markdown knowledge system with AI-agent workflows, security boundaries, and companion-style memory patterns.
-
-https://github.com/Emanuel-Walker/obsidian-second-brain
-
-## What I'm interested in
-
-I'm especially interested in projects involving:
-
-- cyber defense
-- cloud and identity security
-- detection engineering
-- practical AI security
-- agent workflows
-- developer tooling
-- automation that reduces human friction
-
-## Collaboration
-
-I'm open to collaborating on thoughtful cybersecurity, AI, automation, and open-source projects.
-
-If you reach out, send the problem you are trying to solve and what you have already tried.
-
-## Credentials
-
-- M.S. Cybersecurity and Information Assurance
-- CompTIA Security+
-- CompTIA CySA+
-- CompTIA SecurityX (CASP+)
-
-## Writing
-
-Author of *UNSHAKEN: Finding God's Strength When Life Trembles*.
-
-## Reach me
-
-🌐 https://EmanuelWalker.com
-
-For technical work, GitHub is the best place to start.
-
-## A note about older repositories
-
-Some older repositories on this account are historical forks or learning copies of community projects.
-
-Their READMEs identify that clearly.
-
-If you are evaluating my current technical work, start with the **Cyber Portfolio** above.
+The evidence is public. The step-by-step build guides are not published here.
